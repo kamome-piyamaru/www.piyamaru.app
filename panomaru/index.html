@@ -80,7 +80,6 @@
     .prod-download{display:grid;gap:2px;align-content:center;min-height:48px;padding:8px 10px;border:1px solid var(--pano-line);border-radius:10px;background:var(--pano-soft);color:var(--pano-ink);text-decoration:none;font-size:13px;font-weight:700;line-height:1.35}
     .prod-download[href]:hover{border-color:var(--pano-ink)}
     .prod-download[href]:focus-visible{outline:2px solid var(--pano-ink);outline-offset:2px}
-    .prod-download[aria-disabled="true"]{background:var(--surface);border-color:var(--line);color:var(--ink-sub)}
     .prod-download small{font-size:11px;font-weight:500}
 
 
@@ -191,9 +190,9 @@
           </div>
           <p>VR・360°の写真や動画、一般の画像・動画を、ローカルからすぐに閲覧できるビューアー。</p>
           <dl><dt>料金</dt><dd>無料・アカウント登録不要</dd></dl>
-          <div class="prod-downloads" data-download-product="panomaru-xr" role="group" aria-label="panomaru XR のダウンロード">
-            <a class="prod-download" data-download-target="macos-arm64" aria-disabled="true"><span>Mac（Apple Silicon）</span><small>準備中</small></a>
-            <a class="prod-download" data-download-target="windows-x64" aria-disabled="true"><span>Windows（x64）</span><small>準備中</small></a>
+          <div class="prod-downloads" role="group" aria-label="panomaru XR のダウンロード">
+            <a class="prod-download" href="https://download.piyamaru.app/panomaru-xr/latest/macos-arm64"><span>Mac（Apple Silicon）</span><small>ダウンロード (.dmg)</small></a>
+            <a class="prod-download" href="https://download.piyamaru.app/panomaru-xr/latest/windows-x64"><span>Windows（x64）</span><small>ダウンロード (.exe)</small></a>
           </div>
           <p class="note">Windows 版で Chrome に「一般的にダウンロードされるものではない」と表示されたら、<kbd>Ctrl</kbd>＋<kbd>J</kbd> で履歴を開きます。このページから取得した XR のファイルであることを確認し、右端の「⋮」からダウンロードを続行できます。</p>
         </article>
@@ -204,9 +203,9 @@
           </div>
           <p>PDF・Markdownなどを表示・編集。すべての機能を無料・アカウント登録不要で使えます。</p>
           <dl><dt>料金</dt><dd>無料・アカウント登録不要</dd></dl>
-          <div class="prod-downloads" data-download-product="panomaru-doc" role="group" aria-label="panomaru Doc のダウンロード">
-            <a class="prod-download" data-download-target="macos-arm64" aria-disabled="true"><span>Mac（Apple Silicon）</span><small>準備中</small></a>
-            <a class="prod-download" data-download-target="windows-x64" aria-disabled="true"><span>Windows（x64）</span><small>準備中</small></a>
+          <div class="prod-downloads" role="group" aria-label="panomaru Doc のダウンロード">
+            <a class="prod-download" href="https://download.piyamaru.app/panomaru-doc/latest/macos-arm64"><span>Mac（Apple Silicon）</span><small>ダウンロード (.dmg)</small></a>
+            <a class="prod-download" href="https://download.piyamaru.app/panomaru-doc/latest/windows-x64"><span>Windows（x64）</span><small>ダウンロード (.exe)</small></a>
           </div>
         </article>
       </div>
@@ -239,6 +238,5 @@
       </nav>
     </footer>
   </div>
-  <script src="./download-widget.js" defer></script>
 </body>
 </html>
